@@ -1,0 +1,30 @@
+.app-shell {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7ff 0%, #eef2ff 100%);
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.topbar {
+  background: #1e3a8a;
+  color: white;
+  padding: 1.5rem 2rem;
+  border-radius: 16px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 24px rgba(30, 58, 138, 0.2);
+}
+
+.topbar h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.8rem;
+}
+
+.topbar p {
+  margin: 0;
+  opacity: 0.85;
+}
+
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+}

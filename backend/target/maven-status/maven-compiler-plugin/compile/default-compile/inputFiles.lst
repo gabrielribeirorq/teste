@@ -1,0 +1,12 @@
+/workspaces/teste/backend/src/main/java/com/example/usuariosapi/UsuariosApiApplication.java
+/workspaces/teste/backend/src/main/java/com/example/usuariosapi/config/CorsConfig.java
+/workspaces/teste/backend/src/main/java/com/example/usuariosapi/config/GlobalCorsFilter.java
+/workspaces/teste/backend/src/main/java/com/example/usuariosapi/controller/UsuarioController.java
+/workspaces/teste/backend/src/main/java/com/example/usuariosapi/dto/UsuarioRequestDTO.java
+/workspaces/teste/backend/src/main/java/com/example/usuariosapi/dto/UsuarioResponseDTO.java
+/workspaces/teste/backend/src/main/java/com/example/usuariosapi/entity/Usuario.java
+/workspaces/teste/backend/src/main/java/com/example/usuariosapi/exception/ApiExceptionHandler.java
+/workspaces/teste/backend/src/main/java/com/example/usuariosapi/exception/UsuarioNaoEncontradoException.java
+/workspaces/teste/backend/src/main/java/com/example/usuariosapi/mapper/UsuarioMapper.java
+/workspaces/teste/backend/src/main/java/com/example/usuariosapi/repository/UsuarioRepository.java
+/workspaces/teste/backend/src/main/java/com/example/usuariosapi/service/UsuarioService.java
